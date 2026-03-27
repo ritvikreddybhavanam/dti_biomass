@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "405398904156",
+    "project_id": "authtutorial-22b63",
+    "storage_bucket": "authtutorial-22b63.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:405398904156:android:87379cd46c299f69dc3599",
+        "android_client_info": {
+          "package_name": "com.example.dti_biomass"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCyAuYHCtXwC-_tYknD8FSGXm9jNteDl9I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
